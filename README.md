@@ -5,7 +5,15 @@
 ## Встановлення (Windows/macOS/Linux)
 1. Встановити Dart SDK 3.x за офіційною інструкцією: https://dart.dev/get-dart. Перевірено на Dart 3.14.5; для точного відтворення використайте цю версію або сумісний сучасний Dart 3.x.
 2. Встановити Git та VS Code з розширенням Dart (або IntelliJ IDEA).
-3. Відкрити кореневу папку проєкту в терміналі:
+3. Розпакувати ZIP. Поруч із папкою з кодом є `dart_basics_lypovyi.bundle` — повна локальна Git-історія. Щоб працювати з нею, у терміналі в папці розпакованого ZIP виконайте:
+
+```sh
+git clone dart_basics_lypovyi.bundle dart_basics_lypovyi_git
+cd dart_basics_lypovyi_git
+git log --oneline
+```
+
+Без Git-історії можна відкрити безпосередньо папку `dart_basics_lypovyi`. Потім:
 ```sh
 dart --version
 dart pub get
