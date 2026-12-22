@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="dart_basics_lypovyi API docs, for the Dart programming language.">
+  <title>dart_basics_lypovyi - Dart API docs</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="static-assets/github.css?v1">
+  <link rel="stylesheet" href="static-assets/styles.css?v1">
+  <link rel="icon" href="static-assets/favicon.png?v1">
+  
+</head>
+
+<body data-base-href="" data-using-base-href="false" class="light-theme">
+<div id="overlay-under-drawer"></div>
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li class="self-crumb">dart_basics_lypovyi package</li>
+  </ol>
+  <div class="self-name">dart_basics_lypovyi</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <button class="toggle" id="theme-button" title="Toggle between light and dark mode" aria-label="Light and dark mode toggle">
+    <span id="dark-theme-button" class="material-symbols-outlined" aria-hidden="true">
+      dark_mode
+    </span>
+    <span id="light-theme-button" class="material-symbols-outlined" aria-hidden="true">
+      light_mode
+    </span>
+  </button>
+</header>
+<main>
+  <div id="dartdoc-main-content" class="main-content">
+      
+<section class="desc markdown">
+  <h1 id="-dart----4">Основи Dart — практична робота №4</h1>
+<p>Навчальний <strong>AI-assisted приклад</strong> за методичкою викладача «Програмування для мобільних платформ». Мета: зрозуміти базовий синтаксис, ООП, колекції і асинхронність через п'ять робочих консольних програм. Дані студентів, дати народження, навички та викладач — демонстраційні, не реальний реєстр.</p>
+<h2 id="-windowsmacoslinux">Встановлення (Windows/macOS/Linux)</h2>
+<ol>
+<li>Встановити Dart SDK 3.x за офіційною інструкцією: <a href="https://dart.dev/get-dart">https://dart.dev/get-dart</a>. Перевірено на Dart 3.14.5; для точного відтворення використайте цю версію або сумісний сучасний Dart 3.x.</li>
+<li>Встановити Git та VS Code з розширенням Dart (або IntelliJ IDEA).</li>
+<li>Відкрити кореневу папку проєкту в терміналі:</li>
+</ol>
+<pre class="language-sh"><code class="language-sh">dart --version
+dart pub get
+dart analyze --fatal-infos
+dart format --output=none --set-exit-if-changed bin lib test
+dart test
+</code></pre>
+<h2 id="--">Як запустити завдання</h2>
+<p>Усі команди виконуються з кореня проєкту.</p>
+<table>
+<thead>
+<tr>
+<th>Команда</th>
+<th>Що показує</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>dart run bin/task1_variables.dart</code></td>
+<td>типи, null safety, калькулятор з перевіркою</td>
+</tr>
+<tr>
+<td><code>dart run bin/task2_functions.dart</code></td>
+<td>параметри, замикання, рекурсія та аналіз тексту</td>
+</tr>
+<tr>
+<td><code>dart run bin/task3_classes.dart</code></td>
+<td>система університету, CRUD, успадкування і поліморфізм</td>
+</tr>
+<tr>
+<td><code>dart run bin/task4_collections.dart</code></td>
+<td>аналіз CSV, колекції, рейтинг, звіт, діаграма та час обчислень</td>
+</tr>
+<tr>
+<td><code>dart run bin/task5_async.dart</code></td>
+<td>Future, паралельність, таймаут, Stream і JSON</td>
+</tr>
+</tbody>
+</table>
+<h2 id="">Структура</h2>
+<ul>
+<li><code>bin/</code>: консольні демонстрації.</li>
+<li><code>lib/models/</code>: <code>Person</code>, <code>Student</code>, <code>Professor</code>, <code>Course</code>, <code>University</code>.</li>
+<li><code>lib/utils/</code>: калькулятор, функції, обробка колекцій, CSV та асинхронні операції.</li>
+<li><code>data/students.csv</code>: навчальні дані з простими нецитованими полями; навички розділені символом <code>|</code>.</li>
+<li><code>test/</code>: unit tests.</li>
+<li><code>reports/</code>: результати справжніх запусків; JSON, CSV, SVG-діаграма.</li>
+<li><code>evidence/</code>: справжні консольні логи виконання, аналізатора, тестів, покриття.</li>
+<li><code>docs/</code>: UML, пояснення до захисту, API-документація (за наявності).</li>
+</ul>
+<h2 id="-">Приклади використання</h2>
+<pre class="language-dart"><code class="language-dart">import 'package:dart_basics_lypovyi/models/student.dart';
+final student = Student(
+  id: 's1',
+  firstName: 'Роман',
+  lastName: 'Липовий',
+  birthDate: DateTime(2003, 1, 1),
+);
+student.enrollInCourse('dart');
+student.addGrade('dart', 95);
+print(student.gpa); // 95.0
+</code></pre>
+<pre class="language-dart"><code class="language-dart">import 'package:dart_basics_lypovyi/utils/calculator.dart';
+print(Calculator.calculate(20, 5, '+')); // 25
+</code></pre>
+<h2 id="--2">Очікувані результати</h2>
+<ul>
+<li>У калькуляторі: 25, 15, 100, 4.0 та оброблене ділення на нуль.</li>
+<li>В університеті після оновлення бала Романа до 95 і видалення Максима: <strong>2 студенти, 1 викладач, 1 курс, середній бал 92.50</strong>.</li>
+<li>CSV-аналіз використовує інший, розширений набір із 4 студентів (Dart середній 87.00, Math 78.75).</li>
+<li>Послідовні та паралельні симуляції дають однакові дані; час змінюється між запусками. Мережа не використовується.</li>
+</ul>
+<h2 id="---2">Якість і покриття</h2>
+<pre class="language-sh"><code class="language-sh">dart test --coverage=coverage --reporter expanded
+dart run coverage:format_coverage --lcov --in=coverage --out=evidence/coverage.lcov --report-on=lib
+dart doc --output docs/api
+</code></pre>
+<p><code>evidence/coverage_summary.md</code> — покриття бібліотечних класів/функцій; консольні entry points перевіряються окремими реальними запусками. Діаграма класів: <a href="docs/university.png">PNG</a> / <a href="docs/university.svg">SVG</a>. Діаграма оцінок: <a href="reports/grade_chart.svg">SVG</a>.</p>
+<h2 id="---">Як завершити роботу самостійно</h2>
+<p>Викладач оцінює власне програмування, розуміння та історію роботи. Див. <a href="docs/%D0%97%D0%90%D0%A5%D0%98%D0%A1%D0%A2.md">підготовку до захисту</a>. Після власного доопрацювання — збережіть <strong>власні</strong> коміти; за потреби створіть публічний репозиторій GitHub з назвою <code>dart-basics-lypovyi</code>, перевірте його вміст і виконайте:</p>
+<pre class="language-sh"><code class="language-sh">git remote add origin https://github.com/YOUR_USERNAME/dart-basics-lypovyi.git
+git push -u origin main
+</code></pre>
+<p>Попередня локальна історія реальна, але створена AI-асистентом, а не студентом. Нічого не публікувалося. URL GitHub слід надати викладачеві лише після того, як ви створите репозиторій. Зафіксовані текстові логи — реальні запуски на Dart; на своєму ПК зробіть також власні скріншоти запусків.</p>
+<h2 id="----2">Декларація використання ШІ (обов'язкова)</h2>
+<ul>
+<li><strong>Інструмент:</strong> ChatGPT / AI-асистент OpenAI (dot).</li>
+<li><strong>Мета:</strong> створити навчальний приклад і пояснення усіх п'яти програм за практичною №4, написати модульні тести, запустити аналізатор/програми, підготувати CSV, JSON, UML, звіти та інструкції.</li>
+<li><strong>Запит:</strong> користувач попросив повністю виконати завдання, надане викладачем («Ти можеш мені виконати повністю це завдання, яке було надане викладачем»), відповідно до PDF-інструкції «Практична робота 4: Основи мови Dart».</li>
+<li><strong>Фрагменти, згенеровані ШІ:</strong> вихідний код у <code>bin/</code>, <code>lib/</code> і <code>test/</code>, демонстраційний набір даних, документація, UML та допоміжний код звітів. Коміти зроблено асистентом з автором AI study assistant. Логи/покриття/звіти отримані реальними запусками цього коду, а не вигадані.</li>
+<li><strong>Власне доопрацювання студента:</strong> ще не підтверджено. Студент повинен сам запустити, зрозуміти, перевірити й доопрацювати приклад, задокументувати конкретні власні зміни та чесно доповнити декларацію. Не подавайте цей повністю створений асистентом приклад під виглядом власної роботи.</li>
+</ul>
+</section>
+
+
+      <section class="summary">
+          <h2>Libraries</h2>
+        <dl>
+          <dt id="course">
+  <span class="name"><a href="models_course/">models/course</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+          <dt id="person">
+  <span class="name"><a href="models_person/">models/person</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+          <dt id="professor">
+  <span class="name"><a href="models_professor/">models/professor</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+          <dt id="student">
+  <span class="name"><a href="models_student/">models/student</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+          <dt id="university">
+  <span class="name"><a href="models_university/">models/university</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+          <dt id="async_processor">
+  <span class="name"><a href="utils_async_processor/">utils/async_processor</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+          <dt id="calculator">
+  <span class="name"><a href="utils_calculator/">utils/calculator</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+          <dt id="data_processor">
+  <span class="name"><a href="utils_data_processor/">utils/data_processor</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+          <dt id="functions">
+  <span class="name"><a href="utils_functions/">utils/functions</a></span> 
+
+</dt>
+<dd>Basic functions, recursion and text analysis.
+</dd>
+
+          <dt id="sample_data">
+  <span class="name"><a href="utils_sample_data/">utils/sample_data</a></span> 
+
+</dt>
+<dd>
+</dd>
+
+        </dl>
+      </section>
+  </div> <!-- /.main-content -->
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li class="self-crumb">dart_basics_lypovyi package</li>
+</ol>
+
+    <h5 class="hidden-xs"><span class="package-name">dart_basics_lypovyi</span> <span class="package-kind">package</span></h5>
+    <ol>
+      <li class="section-title">Libraries</li>
+      <li><a href="models_course/">models/course</a></li>
+      <li><a href="models_person/">models/person</a></li>
+      <li><a href="models_professor/">models/professor</a></li>
+      <li><a href="models_student/">models/student</a></li>
+      <li><a href="models_university/">models/university</a></li>
+      <li><a href="utils_async_processor/">utils/async_processor</a></li>
+      <li><a href="utils_calculator/">utils/calculator</a></li>
+      <li><a href="utils_data_processor/">utils/data_processor</a></li>
+      <li><a href="utils_functions/">utils/functions</a></li>
+      <li><a href="utils_sample_data/">utils/sample_data</a></li>
+</ol>
+
+  </div>
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+  </div>
+</main>
+<footer>
+  <span class="no-break">
+    dart_basics_lypovyi
+      1.0.0
+  </span>
+  
+</footer>
+
+
+<script src="static-assets/highlight.pack.js?v1"></script>
+<script src="static-assets/docs.dart.js"></script>
+
+</body>
+</html>
+
