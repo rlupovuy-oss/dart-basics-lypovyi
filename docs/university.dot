@@ -1,0 +1,16 @@
+digraph UniversityModel {
+ graph [rankdir=TB, bgcolor="white", pad=.2];
+ node [shape=record, fontname="DejaVu Sans", fontsize=11, style=filled, fillcolor="#eff0fc"];
+ edge [fontname="DejaVu Sans", fontsize=10];
+ Person [label="{«abstract» Person|id : String\lfirstName : String\llastName : String\lbirthDate : DateTime\l|fullName : String\lage : int\lrole : String\l}"];
+ Student [label="{Student|enrolledCourses : List\lgrades : Map\lskills : Set\ladmissionYear : int\l|gpa : double\lenrollInCourse()\laddGrade()\lgetPassedCourses()\ltoJson() / fromJson()\l}"];
+ Professor [label="{Professor|department : String\lsalary : double\ltaughtCourses : List\l|teach()\lstopTeaching()\l}"];
+ Course [label="{Course|id, name, description : String\lcredits : int\linstructor : String\lprerequisites : List\l|hasPrerequisites()\lcanStudentEnroll()\l}"];
+ University [label="{University|name : String\lstudents : List\lprofessors : List\lcourses : List\l|addStudent() / removeStudent()\lfindStudentById()\lupdateGrade()\lenroll() / addCourse()\lgenerateStatistics()\l}"];
+ Student -> Person [arrowhead=empty];
+ Professor -> Person [arrowhead=empty];
+ University -> Student [label="0..*", dir=both, arrowtail=odiamond, arrowhead=none];
+ University -> Professor [label="0..*", dir=both, arrowtail=odiamond, arrowhead=none];
+ University -> Course [label="0..*", dir=both, arrowtail=odiamond, arrowhead=none];
+ Course -> Student [label="eligibility", style=dashed];
+}
