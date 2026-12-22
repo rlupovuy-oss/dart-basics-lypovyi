@@ -1,0 +1,5 @@
+id,firstName,lastName,birthDate,admissionYear,skills,dart,math
+s1,Роман,Липовий,2003-01-01,2025,Dart|Git,95,85
+s2,Анна,Савчук,2004-06-15,2025,Dart|SQL,90,92
+s3,Максим,Коваль,2002-09-10,2024,Python|Git,75,58
+s4,Ірина,Бойко,2004-03-20,2025,SQL|Dart,88,80
