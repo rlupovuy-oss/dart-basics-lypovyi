@@ -11,8 +11,13 @@ void main() {
 }
 
 void testBasicFunctions() {
-  print('Сума: ${calculateSum(20, 5)}; середнє: ${calculateAverage([85, 90, 95])}');
-  print(formatName('Роман', 'Липовий', middleName: 'Анатолійович', uppercase: true));
+  print('Сума: ${calculateSum(20, 5)}; середнє: ${calculateAverage([
+        85,
+        90,
+        95
+      ])}');
+  print(formatName('Роман', 'Липовий',
+      middleName: 'Анатолійович', uppercase: true));
 }
 
 void testAdvancedFunctions() {
@@ -24,7 +29,8 @@ void testAdvancedFunctions() {
 void testFunctionalProgramming() {
   final list = [1, 2, 3, 4, 5];
   int apply(int x, int Function(int) f) => f(x);
-  print('map: ${list.map((n) => n*n).toList()}');
+  print('map: ${list.map((n) => n * n).toList()}');
   print('where: ${list.where((n) => n.isEven).toList()}');
-  print('fold: ${list.fold<int>(0, (a,b) => a+b)}; apply: ${apply(4, (n) => n*2)}');
+  print(
+      'fold: ${list.fold<int>(0, (a, b) => a + b)}; apply: ${apply(4, (n) => n * 2)}');
 }

@@ -1,0 +1,62 @@
+{
+  "statistics": {
+    "students": 4,
+    "professors": 1,
+    "courses": 2,
+    "averageGpa": 82.875
+  },
+  "ranking": [
+    {
+      "id": "s2",
+      "name": "Анна Савчук",
+      "gpa": 91.0
+    },
+    {
+      "id": "s1",
+      "name": "Роман Липовий",
+      "gpa": 90.0
+    },
+    {
+      "id": "s4",
+      "name": "Ірина Бойко",
+      "gpa": 84.0
+    },
+    {
+      "id": "s3",
+      "name": "Максим Коваль",
+      "gpa": 66.5
+    }
+  ],
+  "groups": {
+    "2025": [
+      "Роман Липовий",
+      "Анна Савчук",
+      "Ірина Бойко"
+    ],
+    "2024": [
+      "Максим Коваль"
+    ]
+  },
+  "courseAverages": {
+    "dart": 87.0,
+    "math": 78.75
+  },
+  "courses": [
+    {
+      "courseId": "dart",
+      "name": "Dart",
+      "enrolled": 4,
+      "graded": 4,
+      "passed": 4,
+      "average": 87.0
+    },
+    {
+      "courseId": "math",
+      "name": "Math",
+      "enrolled": 4,
+      "graded": 4,
+      "passed": 3,
+      "average": 78.75
+    }
+  ]
+}

@@ -22,7 +22,8 @@ void demonstrateNumbers() {
   double b = 5.5;
   num value = a + b;
   print('int: $a; double: $b; num: $value');
-  print('Операції: ${a + b}, ${a - b}, ${a * b}, ${a / b}, ${a ~/ b}, ${a % b}');
+  print(
+      'Операції: ${a + b}, ${a - b}, ${a * b}, ${a / b}, ${a ~/ b}, ${a % b}');
   print('Перетворення: ${b.toInt()}, ${a.toDouble()}, ${int.parse("42")}');
 }
 
@@ -33,22 +34,26 @@ void demonstrateStrings() {
 Перший рядок
 Другий рядок''';
   print(multiline);
-  print('Довжина: ${name.length}; великі: ${name.toUpperCase()}; contains: ${name.contains("ом")}');
+  print(
+      'Довжина: ${name.length}; великі: ${name.toUpperCase()}; contains: ${name.contains("ом")}');
 }
 
 void demonstrateBooleans() {
   final ready = 85 >= 60;
   final active = true;
-  print('Здав і активний: ${ready && active}; або: ${ready || false}; не здав: ${!ready}');
+  print(
+      'Здав і активний: ${ready && active}; або: ${ready || false}; не здав: ${!ready}');
   print(ready ? 'Залік' : 'Незалік');
 }
 
 void demonstrateCollections() {
-  final numbers = <int>[1, 2, 3]..add(4);
-  final unique = [1, 2, 2, 3].toSet();
+  final numbers = <int>[1, 2, 3, 4];
+  final unique = numbers.toSet();
+  unique.add(2);
   final grades = <String, int>{'Dart': 90, 'Math': 85};
   print('List: $numbers, Set: $unique, Map: $grades');
-  print('Парні: ${numbers.where((n) => n.isEven).toList()}; предмети: ${grades.keys.toList()}');
+  print(
+      'Парні: ${numbers.where((n) => n.isEven).toList()}; предмети: ${grades.keys.toList()}');
 }
 
 String greet({required String name}) => 'Вітаю, $name';

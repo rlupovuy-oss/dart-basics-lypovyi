@@ -1,0 +1,78 @@
+[
+  {
+    "id": "s1",
+    "firstName": "Роман",
+    "lastName": "Липовий",
+    "birthDate": "2003-01-01T00:00:00.000",
+    "enrolledCourses": [
+      "dart",
+      "math"
+    ],
+    "grades": {
+      "dart": 95.0,
+      "math": 85.0
+    },
+    "skills": [
+      "Dart",
+      "Git"
+    ],
+    "admissionYear": 2025
+  },
+  {
+    "id": "s2",
+    "firstName": "Анна",
+    "lastName": "Савчук",
+    "birthDate": "2004-06-15T00:00:00.000",
+    "enrolledCourses": [
+      "dart",
+      "math"
+    ],
+    "grades": {
+      "dart": 90.0,
+      "math": 92.0
+    },
+    "skills": [
+      "Dart",
+      "SQL"
+    ],
+    "admissionYear": 2025
+  },
+  {
+    "id": "s3",
+    "firstName": "Максим",
+    "lastName": "Коваль",
+    "birthDate": "2002-09-10T00:00:00.000",
+    "enrolledCourses": [
+      "dart",
+      "math"
+    ],
+    "grades": {
+      "dart": 75.0,
+      "math": 58.0
+    },
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "admissionYear": 2024
+  },
+  {
+    "id": "s4",
+    "firstName": "Ірина",
+    "lastName": "Бойко",
+    "birthDate": "2004-03-20T00:00:00.000",
+    "enrolledCourses": [
+      "dart",
+      "math"
+    ],
+    "grades": {
+      "dart": 88.0,
+      "math": 80.0
+    },
+    "skills": [
+      "SQL",
+      "Dart"
+    ],
+    "admissionYear": 2025
+  }
+]

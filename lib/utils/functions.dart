@@ -3,11 +3,17 @@ library;
 
 int calculateSum(int a, int b) => a + b;
 
-double calculateAverage(List<double> numbers) =>
-    numbers.isEmpty ? 0 : numbers.fold<double>(0, (a, b) => a + b) / numbers.length;
+double calculateAverage(List<double> numbers) => numbers.isEmpty
+    ? 0
+    : numbers.fold<double>(0, (a, b) => a + b) / numbers.length;
 
-String formatName(String firstName, String lastName, {String? middleName, bool uppercase = false}) {
-  final full = [firstName, if (middleName != null && middleName.isNotEmpty) middleName, lastName].join(' ');
+String formatName(String firstName, String lastName,
+    {String? middleName, bool uppercase = false}) {
+  final full = [
+    firstName,
+    if (middleName != null && middleName.isNotEmpty) middleName,
+    lastName
+  ].join(' ');
   return uppercase ? full.toUpperCase() : full;
 }
 
@@ -30,10 +36,12 @@ int Function() counter() {
 }
 
 List<String> words(String text) => RegExp(r"[\p{L}\p{N}]+", unicode: true)
-    .allMatches(text.toLowerCase()).map((m) => m.group(0)!).toList();
+    .allMatches(text.toLowerCase())
+    .map((m) => m.group(0)!)
+    .toList();
 
 Map<String, int> analyzeText(String text) => {
-  'words': words(text).length,
-  'characters': text.runes.length,
-  'withoutSpaces': text.replaceAll(RegExp(r'\s'), '').runes.length,
-};
+      'words': words(text).length,
+      'characters': text.runes.length,
+      'withoutSpaces': text.replaceAll(RegExp(r'\s'), '').runes.length,
+    };
