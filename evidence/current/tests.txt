@@ -1,0 +1,24 @@
+00:00 +0: loading test/utils_test.dart
+00:00 +0: test/models_test.dart: Student full name role age and initial GPA
+00:00 +1: test/models_test.dart: Student full name role age and initial GPA
+00:00 +2: test/models_test.dart: Student full name role age and initial GPA
+00:00 +3: test/utils_test.dart: Calculator and functions invalid arithmetic
+00:00 +4: test/models_test.dart: Student duplicate enrollment ignored
+00:00 +5: test/utils_test.dart: Calculator and functions sum, average and formatting
+00:00 +6: test/models_test.dart: Student grade bounds and course enrollment validated
+00:00 +7: test/utils_test.dart: Calculator and functions recursion and closures
+00:00 +8: test/models_test.dart: Student grade replacement and pass threshold
+00:00 +9: test/utils_test.dart: Calculator and functions text analysis handles Ukrainian and spaces
+00:00 +10: test/models_test.dart: Student JSON round-trip and read-only grades
+00:00 +11: test/utils_test.dart: Data processing filter, unique and common collections
+00:00 +12: test/utils_test.dart: Data processing filter, unique and common collections
+00:00 +13: test/models_test.dart: University duplicate IDs, CRUD, statistics
+00:00 +14: test/utils_test.dart: Data processing group ranking and averages
+00:00 +15: test/utils_test.dart: Data processing group ranking and averages
+00:00 +16: test/utils_test.dart: Data processing group ranking and averages
+00:00 +17: test/utils_test.dart: Data processing group ranking and averages
+00:00 +18: test/utils_test.dart: Data processing empty input
+00:00 +19: test/utils_test.dart: Asynchronous fetch, error and timeout
+00:00 +20: test/utils_test.dart: Asynchronous stream transformation
+00:00 +21: test/utils_test.dart: Asynchronous file round-trip
+00:00 +22: All tests passed!

@@ -1,0 +1,10 @@
+>>> dart bin/task5_async.dart
+=== Dart Async Programming Demo ===
+Послідовно: [Дані s1, Дані s2, Дані s3]; 366 мс
+Паралельно: [Дані s1, Дані s2, Дані s3]; 123 мс
+Помилка: Студента не знайдено
+Таймаут оброблено
+Stream: Роман Липовий
+Stream: Анна Савчук
+JSON: прочитано 4 записів; результат: {dart: 87.0, math: 78.75}
+Створено reports/students.json і async_result.json
