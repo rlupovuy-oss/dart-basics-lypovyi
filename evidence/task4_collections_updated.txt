@@ -1,0 +1,16 @@
+>>> dart run bin/task4_collections.dart
+=== Dart Collections & Data Processing Demo ===
+Сортування: [1, 2, 3, 4, 5, 6]
+map: [36, 16, 9, 1, 4, 25]
+where: [6, 4, 2]
+fold: 21; reduce: 21
+union: {Dart, Git, SQL}; intersection: {Git}
+Слова: {dart: 2, це: 1, мова: 1}
+Рейтинг: [{id: s2, name: Анна Савчук, gpa: 91.0}, {id: s1, name: Роман Липовий, gpa: 90.0}, {id: s4, name: Ірина Бойко, gpa: 84.0}, {id: s3, name: Максим Коваль, gpa: 66.5}]
+Навички: {Dart, Git, SQL, Python}
+Спільні курси: {dart, math}
+Групи за роками вступу: {2025: [Роман Липовий, Анна Савчук, Ірина Бойко], 2024: [Максим Коваль]}
+Середні бали: {dart: 87.0, math: 78.75}
+Звіт: [{courseId: dart, name: Dart, enrolled: 4, graded: 4, passed: 4, average: 87.0}, {courseId: math, name: Math, enrolled: 4, graded: 4, passed: 3, average: 78.75}]
+Benchmark: 10000 розрахунків середнього бала: 37785 мкс
+Створено reports/analysis.json, course_report.csv і grade_chart.svg

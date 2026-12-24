@@ -1,0 +1,6 @@
+Resolving dependencies...
+Downloading packages...
+  lints 5.1.1 (6.1.0 available)
+Got dependencies!
+1 package has newer versions incompatible with dependency constraints.
+Try `dart pub outdated` for more information.

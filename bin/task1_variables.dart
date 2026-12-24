@@ -10,6 +10,8 @@ void main() {
   for (final op in ['+', '-', '*', '/', '%']) {
     print('20 $op 5 = ${Calculator.calculate(20, 5, op)}');
   }
+  print('Квадрат 7: ${Calculator.square(7)}');
+  print('Квадрат -5: ${Calculator.square(-5)}');
   try {
     Calculator.calculate(20, 0, '/');
   } on ArgumentError catch (e) {

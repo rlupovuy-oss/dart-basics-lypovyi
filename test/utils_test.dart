@@ -16,6 +16,11 @@ void main() {
       expect(Calculator.calculate(20, 5, '/'), 4);
       expect(Calculator.calculate(20, 5, '%'), 0);
     });
+    test('square handles positive, negative and zero values', () {
+      expect(Calculator.square(7), 49);
+      expect(Calculator.square(-5), 25);
+      expect(Calculator.square(0), 0);
+    });
     test('invalid arithmetic', () {
       expect(() => Calculator.calculate(20, 0, '/'), throwsArgumentError);
       expect(() => Calculator.calculate(20, 0, '%'), throwsArgumentError);
